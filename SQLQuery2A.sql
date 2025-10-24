@@ -1,0 +1,7 @@
+SELECT DISTINCT City
+FROM Customers 
+WHERE City NOT IN (
+	SELECT DISTINCT City
+	FROM Employees
+)
+ORDER BY City ASC;
